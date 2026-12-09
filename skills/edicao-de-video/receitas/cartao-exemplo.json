@@ -1,0 +1,27 @@
+{
+  "marca": "Minha Marca",
+  "apoio": "Uma linha sobre o que o produto faz",
+  "selo": "1'",
+  "titulo": "Título do cartão",
+  "linhas": [
+    "Primeira linha da promessa",
+    "segunda linha da promessa"
+  ],
+  "rodape": "benefício · benefício",
+  "botao": "Toque em saiba mais",
+  "cor": [
+    60,
+    110,
+    220
+  ],
+  "cor_escura": [
+    30,
+    60,
+    150
+  ],
+  "tinta": [
+    30,
+    30,
+    40
+  ]
+}
